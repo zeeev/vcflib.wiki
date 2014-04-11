@@ -74,7 +74,7 @@ A Bayesian approach to Fst is calculated in bFST.  The fundamental concept was d
 
 ## wcFst
 
-Weir and Cockerham's Fst estimator is implemented in wcFst [(paywal - paperlink)](http://www.jstor.org/stable/2408641).  wcFst uses the called genotypes with no error modeling. 
+Weir and Cockerham's Fst estimator is implemented in wcFst [(paywal - paper link)](http://www.jstor.org/stable/2408641).  wcFst uses the called genotypes with no error modeling. 
 
 ### Running distributed example:
 
