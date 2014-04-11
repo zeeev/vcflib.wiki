@@ -19,10 +19,10 @@ GPA++ has three tools to test for population divergence at a SNV/SNP: wcFst, bFs
 
 ## pFst - probabilistic Fst
 
-pFst models the allele frequency spectrum of two populations (target and background) using the beta distribution.  The two parameters (alpha and beta) can be estimated using genotype counts or genotype likelihoods.  Once the parameters have been estimated pFst reports the probability of observing the target's allele frequency given the background.  By default genotype likelihoods are used as it can compensate for NGS noise.  If genotype likelihoods are not available for each genotype the "count" flag can be used to only use the genotypes.  
+pFst models the allele frequency spectrum of two populations (target and background) using the beta distribution.  The two parameters (alpha and beta) can be estimated using genotype counts or genotype likelihoods.  Once the parameters have been estimated pFst reports the probability of observing the target's allele frequency given the background.  By default genotype likelihoods are used as it can compensate for NGS genotyping errors.  If genotype likelihoods are not available for each genotype the "count" flag can be used to only use the genotypes.  
 
 
-### Running distributed examples:
+### Running distributed example:
 
 **WARNING code blocks scroll horizontally**
 
@@ -46,4 +46,13 @@ The resulting output:
 
 ![without-counts](https://github.com/jewmanchue/vcflib/raw/master/examples/612.nocounts_FriApr11_13_16_38.png)
 
-While the differences are visually subtle, genome-wide pFst run with counts has a higher signal to noise ratio.
+While the differences are visually subtle, genome-wide pFst run with counts has a higher signal to noise ratio. Use genotype likelihood when available! 
+
+## bFst
+
+bFst is a Bayesian approach to Fst that also accounts for NGS genotyping errors.  The fundamental concept was described by Kent Holsinger [(paper link)](http://digitalcommons.uconn.edu/cgi/viewcontent.cgi?article=1003&context=eeb_articles). This concept has been extended to use genotype likelihoods.  The major advantage of bFst is Fst credible intervals can be obtained. bFst uses Metropolis Hastings to sample the posterior of Fst and therefore it is very computationally expensive. bFst is only fit for assaying small genoic regions regions.  
+
+### Running distributed example:
+`../bin/bFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf > 612.bFst`
+
+`R --vanilla < ../bin/plotBfst.R --args 612.bFst`
