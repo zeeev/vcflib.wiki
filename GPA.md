@@ -1,5 +1,9 @@
 # What is GPA++ ?
 
+
+The application of population genomics to non-model organisms is greatly facilitated by the low cost of next generation sequencing (NGS).  Barriers, however, exist for using NGS data for population level analyses.  Traditional population genetic metrics, such as Fst¬, are not robust to the genotyping errors inherent in noisy NGS data.  Additionally, many older software tools were never designed to handle the volume of data produced by NGS pipelines. To overcome these limitations we have developed a flexible software library designed specifically for large and noisy NGS datasets.  The Genotype Phenotype Association Toolkit (GPAT) implements both traditional and novel population genetic methods in a single user-friendly framework.  GPAT consists of a suite of command-line tools and a Perl API that programmers can use to develop new applications. To date GPAT has been used successfully to identity genotype-phenotype associations in several real-world datasets including: domestic pigeons, Pox virus and pine rust fungus.  GPAT is open source and freely available for academic use.   
+
+
 GPA++ is an extension The Genotype Phenotype Association Toolkit. The perl implementation of GPA has more bells and whistles than GPA++, but lacks speed. 
 
 # Installing GPA++
