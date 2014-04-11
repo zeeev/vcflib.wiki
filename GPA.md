@@ -53,10 +53,17 @@ While the differences are visually subtle, genome-wide pFst run with counts has 
 A Bayesian approach to Fst is calculated in bFST.  The fundamental concept was described by Kent Holsinger [(paper link)](http://digitalcommons.uconn.edu/cgi/viewcontent.cgi?article=1003&context=eeb_articles). This concept has been extended to use genotype likelihoods.  The major advantage of bFst is Fst credible intervals can be obtained. bFst uses Metropolis Hastings to sample the posterior of Fst and therefore it is very computationally expensive. bFst is only fit for assaying small genomic regions regions.  
 
 ### Running distributed example:
-`../bin/bFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf > 612.bFst`
 
+`cd samples`
+`../bin/bFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf > 612.bFst`
 `R --vanilla < ../bin/plotBfst.R --args 612.bFst`
 
 ## wcFst
 
-Weir and Cockerham's Fst estimator is implemented in wcFst [(paywal - paperlink)](http://www.jstor.org/stable/2408641).  
+Weir and Cockerham's Fst estimator is implemented in wcFst [(paywal - paperlink)](http://www.jstor.org/stable/2408641).  wcFst uses the called genotypes with no error modeling. 
+
+### Running distributed example:
+
+`cd samples`
+`../bin/wcFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf --counts   > 612.wcfst.txt`
+`R --vanilla < ../bin/plotWCfst.R --args 612.wcfst.txt`
