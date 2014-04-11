@@ -43,3 +43,5 @@ The resulting output:
 The resulting output:
 
 ![without-counts](https://github.com/jewmanchue/vcflib/raw/master/examples/612.nocounts_FriApr11_13_16_38.png)
+
+While the differences are visually subtle, genome-wide pFst run with counts has a higher signal to noise ratio.
