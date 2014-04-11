@@ -1,3 +1,7 @@
+# What is GPA++ ?
+
+GPA++ is an extension The Genotype Phenotype Association Toolkit. The perl implementation of GPA has more bells and whistles than GPA++, but lacks speed. 
+
 # Installing GPA++
 
 `git clone --recursive https://github.com/jewmanchue/vcflib.git vcflib` 
