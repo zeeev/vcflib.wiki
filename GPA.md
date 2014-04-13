@@ -2,7 +2,7 @@
 
 **Authors:**
 
-Zev N Kronenberg, Mark Yandell. 
+Zev Kronenberg, Mark Yandell. 
 
 **Abstract:**
 
