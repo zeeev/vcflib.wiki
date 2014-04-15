@@ -1,4 +1,3 @@
-
 # Installing GPA++
 
 `git clone --recursive https://github.com/jewmanchue/vcflib.git vcflib` 
