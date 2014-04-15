@@ -1,7 +1,11 @@
 # Association testing with GPA++
 
+Quick links:
+
 [pFst](##pFst)
+
 [bFst](##bFst)
+
 [wcFst](##wcFst)
 
 
