@@ -1,3 +1,4 @@
+### usage for the smoother program :
 
 ```
 INFO: help
@@ -22,6 +23,8 @@ INFO: optional: s,step     -- window step size in base pairs (default 1000)
 INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu 
 
 ```
+
+### Example with provided data:
 
 `../bin/smoother --file 612.nocounts -w 1000 -s 100 -o pFst > 612.nocounts.smoothed`
 
