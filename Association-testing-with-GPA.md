@@ -67,6 +67,41 @@ While the differences are visually subtle, genome-wide pFst run with counts has 
 
 A Bayesian approach to Fst is calculated in bFST.  The fundamental concept was described by Kent Holsinger [(paper link)](http://digitalcommons.uconn.edu/cgi/viewcontent.cgi?article=1003&context=eeb_articles). This concept has been extended to use genotype likelihoods.  The major advantage of bFst is Fst credible intervals can be obtained. bFst uses Metropolis Hastings to sample the posterior of Fst and therefore it is very computationally expensive. bFst is only fit for assaying small genomic regions regions.  
 
+### Usage for bFst :
+
+```
+INFO: help: 
+
+     bFst is a Bayesian approach to Fst.  Importantly bFst account for genotype uncertainty in the model using genotype likelihoods.
+     For a more detailed description see: Holsinger et al. Molecular Ecology Vol 11, issue 7 2002.  The likelihood function has been 
+     modified to use genotype likelihoods provided by variant callers. There are five free parameters estimated in the model: each 
+     subpopulation's allele frequency and Fis (fixation index, within each subpopulation), a free parameter for the total population's 
+     allele frequency, and Fst. 
+
+Output : 11 columns :                          
+     1.  Seqid                                     
+     2.  Position				     
+     3.  Observed allele frequency in target.	     
+     4.  Estimated allele frequency in target.     
+     5.  Observed allele frequency in background.  
+     6.  Estimated allele frequency in background. 
+     7.  Observed allele frequency combined. 	     
+     8.  Estimated allele frequency in combined.   
+     9.  ML estimate of Fst (mean)		     
+     10. Lower bound of the 95% credible interval  
+     11. Upper bound of the 95% credible interval  
+
+INFO: usage:  bFst --target 0,1,2,3,4,5,6,7 --background 11,12,13,16,17,19,22 --file my.vcf --deltaaf 0.1
+
+INFO: required: t,target     -- a zero bases comma seperated list of target individuals corrisponding to VCF columns
+INFO: required: b,background -- a zero bases comma seperated list of background individuals corrisponding to VCF columns
+INFO: required: f,file a     -- a proper formatted VCF file.  the FORMAT field MUST contain "PL"
+INFO: required: d,deltaaf    -- skip sites were the difference in allele frequency is less than deltaaf
+
+INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu 
+
+```
+
 ### Running distributed example:
 
 ```
