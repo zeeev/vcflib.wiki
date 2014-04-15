@@ -12,6 +12,8 @@ The application of population genomics to non-model organisms is greatly facilit
 
 GPA++ is an extension of The Genotype Phenotype Association Toolkit. The perl implementation of GPA has more bells and whistles than GPA++, but lacks speed. 
 
-#GPA++ uses:
+#GPA++ wiki links:
 
-Association testing [Association testing ](https://github.com/jewmanchue/vcflib/wiki/Association-testing-with-GPA)
+[installing GPA++](https://github.com/jewmanchue/vcflib/wiki/installing)
+
+[Association testing ](https://github.com/jewmanchue/vcflib/wiki/Association-testing-with-GPA)
