@@ -1,19 +1,3 @@
-
-
-# Installing GPA++
-
-`git clone --recursive https://github.com/jewmanchue/vcflib.git vcflib` 
-
-`cd vcflib`
-
-`make`
-
-All program can be found in vcflib/bin.  An example of running one of the programs:
-
-bin/bFst --help
-
-GPA++ uses the Erik Garrison's vcflib [(git profile)](https://github.com/ekg) for parsing and indexing VCF files.  Many thanks to Erik.
-
 # Association testing with GPA++
 
 GPA++ has three tools to test for population divergence at a SNV/SNP: wcFst, bFst, and pFst.  A dataset from a recent publication [(Shapiro et al.)](http://www.ncbi.nlm.nih.gov/pubmed/23371554) is provided with GPA++ for testing and tutorial purposes only. The file scaffold612.vcf, found in vcflib/sampls comprises genotypes of pigeons.  The _Ephb2_ locus ~600KB is strongly associated with the head crest phenotype.  
