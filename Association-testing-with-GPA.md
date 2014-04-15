@@ -7,8 +7,35 @@ GPA++ has three tools to test for population divergence at a SNV/SNP: wcFst, bFs
 
 pFst models the allele frequency spectrum of two populations (target and background) using the beta distribution.  The two parameters (alpha and beta) can be estimated using genotype counts or genotype likelihoods.  Once the parameters have been estimated pFst reports the probability of observing the target's allele frequency given the background.  By default genotype likelihoods are used as it can compensate for NGS genotyping errors.  If genotype likelihoods are not available for each genotype the "count" flag can be used to only use the genotypes.  
 
+### Usage for pFst :
+```
+INFO: help
+INFO: description:
+     pFst is a probabilistic approach for detecting differences in allele frequencies between two populations,           
+     a target and background.  pFst uses the conjugated form of the beta-binomial distributions to estimate              
+     the posterior distribution for the background's allele frequency.  pFst calculates the probability of observing     
+     the target's allele frequency given the posterior distribution of the background. By default	
+     pFst uses the genotype likelihoods to estimate alpha, beta and the allele frequency of the target group.  If you would like to assume	
+     all genotypes are correct set the count flag equal to one.                                    
 
-### Running distributed example:
+Output : 3 columns :     
+     1. seqid            
+     2. position         
+     3. pFst probability 
+
+INFO: usage:  pFst --target 0,1,2,3,4,5,6,7 --background 11,12,13,16,17,19,22 --file my.vcf --deltaaf 0.1
+
+INFO: required: t,target     -- a zero bases comma seperated list of target individuals corrisponding to VCF columns
+INFO: required: b,background -- a zero bases comma seperated list of background individuals corrisponding to VCF columns
+INFO: required: f,file a     -- proper formatted VCF.  the FORMAT field MUST contain "PL"
+INFO: optional: d,deltaaf    -- skip sites where the difference in allele frequencies is less than deltaaf, default is zero
+INFO: optional: c,counts     -- use genotype counts rather than genotype likelihoods to estimate parameters, default false
+
+INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu
+
+```
+
+### Running provided example:
 
 **WARNING code blocks scroll horizontally**
 
