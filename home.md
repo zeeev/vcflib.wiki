@@ -14,6 +14,5 @@ GPA++ is an extension of The Genotype Phenotype Association Toolkit. The perl im
 
 #GPA++ wiki links:
 
-[installing GPA++](https://github.com/jewmanchue/vcflib/wiki/installing)
-
-[Association testing ](https://github.com/jewmanchue/vcflib/wiki/Association-testing-with-GPA)
+* [Installing GPA++](https://github.com/jewmanchue/vcflib/wiki/installing)
+* [Association testing ](https://github.com/jewmanchue/vcflib/wiki/Association-testing-with-GPA)
