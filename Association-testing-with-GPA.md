@@ -1,12 +1,14 @@
 # Association testing with GPA++
 
-[pFst](### pFst - probabilistic Fst)
+[pFst](##pFst)
+[bFst](##bFst)
+[wcFst](##wcFst)
 
 
 GPA++ has three tools to test for population divergence at a SNV/SNP: wcFst, bFst, and pFst.  A dataset from a recent publication [(Shapiro et al.)](http://www.ncbi.nlm.nih.gov/pubmed/23371554) is provided with GPA++ for testing and tutorial purposes only. The file scaffold612.vcf, found in vcflib/sampls comprises genotypes of pigeons.  The _Ephb2_ locus ~600KB is strongly associated with the head crest phenotype.  
 
 
-## pFst - probabilistic Fst
+##pFst
 
 pFst models the allele frequency spectrum of two populations (target and background) using the beta distribution.  The two parameters (alpha and beta) can be estimated using genotype counts or genotype likelihoods.  Once the parameters have been estimated pFst reports the probability of observing the target's allele frequency given the background.  By default genotype likelihoods are used as it can compensate for NGS genotyping errors.  If genotype likelihoods are not available for each genotype the "count" flag can be used to only use the genotypes.  
 
@@ -66,7 +68,7 @@ The resulting output:
 
 While the differences are visually subtle, genome-wide pFst run with counts has a higher signal to noise ratio. Use genotype likelihood when available! 
 
-## bFst
+##bFst
 
 A Bayesian approach to Fst is calculated in bFST.  The fundamental concept was described by Kent Holsinger [(paper link)](http://digitalcommons.uconn.edu/cgi/viewcontent.cgi?article=1003&context=eeb_articles). This concept has been extended to use genotype likelihoods.  The major advantage of bFst is Fst credible intervals can be obtained. bFst uses Metropolis Hastings to sample the posterior of Fst and therefore it is very computationally expensive. bFst is only fit for assaying small genomic regions regions.  
 
@@ -117,7 +119,7 @@ The resulting output:
 
 ![bFst](https://github.com/jewmanchue/vcflib/raw/master/examples/612.bFst_SatApr12_12_29_17.png)
 
-## wcFst
+##wcFst
 
 Weir and Cockerham's Fst estimator is implemented in wcFst [(paywal - paper link)](http://www.jstor.org/stable/2408641).  wcFst uses the called genotypes with no error modeling. 
 
