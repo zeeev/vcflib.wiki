@@ -12,20 +12,22 @@ pFst models the allele frequency spectrum of two populations (target and backgro
 
 **WARNING code blocks scroll horizontally**
 
-`../bin/pFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf --counts   > 612.counts`
+```
+../bin/pFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf --counts   > 612.counts
+R --vanilla < ../bin/plotPfst.R --args 612.counts 
 
-`R --vanilla < ../bin/plotPfst.R --args 612.counts `
+```
 
 The resulting output:
 
 ![with-counts](https://github.com/jewmanchue/vcflib/raw/master/examples/612.counts_FriApr11_13_16_42.png)
 
 
-
-`cd samples`
-`../bin/pFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf > 612.nocounts`
-
-`R --vanilla < ../bin/plotPfst.R --args 612.nocounts`
+```
+cd samples
+../bin/pFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf > 612.nocounts
+R --vanilla < ../bin/plotPfst.R --args 612.nocounts
+```
 
 
 The resulting output:
@@ -56,9 +58,11 @@ Weir and Cockerham's Fst estimator is implemented in wcFst [(paywal - paper link
 
 ### Running distributed example:
 
-`cd samples`
-`../bin/wcFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf --counts   > 612.wcfst.txt`
-`R --vanilla < ../bin/plotWCfst.R --args 612.wcfst.txt`
+```
+cd samples
+../bin/wcFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf --counts   > 612.wcfst.txt
+R --vanilla < ../bin/plotWCfst.R --args 612.wcfst.txt
+```
 
 The resulting output:
 
