@@ -13,3 +13,4 @@ samples/scaffold612.vcf.gz  --region scaffold612:0-800000 > t.txt
 
 The resulting plot:
 
+![xpehh](https://github.com/jewmanchue/vcflib/raw/master/examples/xpehh_WedApr23_11_30_10.png)
