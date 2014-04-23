@@ -27,7 +27,7 @@ INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kro
 
 ```
 
-Running gl-XPEHH with provided data
+Running gl-XPEHH with provided data:
 
 ```
 cd samples 
