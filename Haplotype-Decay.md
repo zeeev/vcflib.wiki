@@ -64,3 +64,7 @@ samples/scaffold612.vcf.gz  --phased 1 --region scaffold612 > t.txt
 
 ```
 
+The resulting plot:
+
+![](https://github.com/jewmanchue/vcflib/raw/master/examples/xp-phased.txt_TueApr29_13_20_47.png)
+
