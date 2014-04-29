@@ -16,7 +16,7 @@ Command line: java -Xmx1778m -jar beagle.jar
 
 **Method1:**
 
-In the first method all genotypes present in the VCF file are treated as the truth.  A stochastic search is then run for 1,000 iterations maximizing EHH across 25 SNPs.  The last five SNPs are maintained for the subsequent window's phasing.  This creates a memory of the running haplotypes.
+In the first method all genotypes present in the VCF file are treated as the truth.  A stochastic search is then run for 1,000 iterations maximizing EHH windows of 25 SNPs.  The last five SNPs are maintained for the subsequent window's phasing.  This creates a memory of the running haplotypes.
 
 **Method2:**
 
