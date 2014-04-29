@@ -21,7 +21,7 @@ Output : 4 columns :
 
 INFO: gl-XPEHH  --target 0,1,2,3,4,5,6,7 --background 11,12,13,16,17,19,22 --file my.vcf --deltaaf 0.1 --ancestral 0        
 
-INFO: required: r,region     -- a genomice range to calculate gl-XPEHH on in the format : "seqid:start-end]" or "seqid" 
+INFO: required: r,region     -- a genomice range to calculate gl-XPEHH on in the format : "seqid:start-end" or "seqid" 
 INFO: required: t,target     -- a zero bases comma seperated list of target individuals corrisponding to VCF columns        
 INFO: required: b,background -- a zero bases comma seperated list of background individuals corrisponding to VCF columns    
 INFO: required: f,file a     -- proper formatted VCF.  the FORMAT field MUST contain "PL" if option phased == 0           
