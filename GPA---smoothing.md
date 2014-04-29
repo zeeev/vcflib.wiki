@@ -28,7 +28,7 @@ INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kro
 
 ```
 ../bin/smoother --file 612.nocounts -w 1000 -s 100 -o pFst > 612.nocounts.smoothed
-R --vanilla < ../bin/plotSmoothed.R --args 612.nocounts.smoothed
+R --vanilla < ../bin/plotSmoothed.R --args 612.nocounts.smoothed pFst
 ```
 
 The resulting output:
