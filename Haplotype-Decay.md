@@ -1,6 +1,6 @@
 ## Description
 
-XPEHH is a popular tool for examining the differences in haplotype decay between two populations. For further reading follow the link: [Sabeti et al. 2007](http://www.nature.com/nature/journal/v449/n7164/full/nature06250.html).  The standard implementation of XPEHH required phased data with no genotypes missing.  This method can suffer from genotyping error as phasing accepts called genotypes as truth.  gl-XPEHH is an extension of the traditional method to account for genotyping error.  gl-XPEHH has its own phasing algorithm specifically designed for EHH. gl-XPEHH's novel phasing method is briefly described and compared to beagle on the GPA++ wiki: [Comparing GPA++ phasing to BEAGLE](https://github.com/jewmanchue/vcflib/wiki/Comparing-GPA---phasing-to-BEAGLE)
+XPEHH is a popular tool for examining the differences in haplotype decay between two populations. For further reading follow the link: [Sabeti et al. 2007](http://www.nature.com/nature/journal/v449/n7164/full/nature06250.html).  The standard implementation of XPEHH requires phased and imputed genotypes.  The XPEHH metric can suffer form genotyping error as phasing accepts called genotypes as truth.  gl-XPEHH is an extension of the traditional method to account for genotyping error.  gl-XPEHH has its own phasing algorithm specifically designed for EHH. gl-XPEHH's novel phasing method is briefly described and compared to beagle on the GPA++ wiki: [Comparing GPA++ phasing to BEAGLE](https://github.com/jewmanchue/vcflib/wiki/Comparing-GPA---phasing-to-BEAGLE)
 
 
 Usage statement:
