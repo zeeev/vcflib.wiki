@@ -21,12 +21,12 @@ Output : 4 columns :
 
 INFO: gl-XPEHH  --target 0,1,2,3,4,5,6,7 --background 11,12,13,16,17,19,22 --file my.vcf --deltaaf 0.1 --ancestral 0        
 
-INFO: required: r,region     -- a genomice range to calculate gl-XPEHH on in the format : seqid:start-end                   
+INFO: required: r,region     -- a genomice range to calculate gl-XPEHH on in the format : "seqid:start-end]" or "seqid" 
 INFO: required: t,target     -- a zero bases comma seperated list of target individuals corrisponding to VCF columns        
 INFO: required: b,background -- a zero bases comma seperated list of background individuals corrisponding to VCF columns    
-INFO: required: f,file a     -- proper formatted VCF.  the FORMAT field MUST contain "PL"                                 
+INFO: required: f,file a     -- proper formatted VCF.  the FORMAT field MUST contain "PL" if option phased == 0           
 INFO: optional: m,mutation   -- which state is derived in vcf [0,1] default is 1                                            
-INFO: optional: d,deltaaf    -- skip sites where the difference in allele frequencies is less than deltaaf, default is zero 
+INFO: optional: p,phased     -- phasing flag [0,1] 0 = phase vcf, 1 = vcf is already phased                                 
 
 INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu 
 
