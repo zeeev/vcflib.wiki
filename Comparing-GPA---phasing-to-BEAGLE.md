@@ -27,3 +27,5 @@ This method only differs from method one in that it treats the genotypes as miss
 Both novel methods were benchmarked agains the BEAGLE phased file.  The comparison data comprised of 20,589 and 16 haplotypes (32,9424 matrix elements).  There were 28,785 mismatches between BEAGLE's matrix and Method one's matrix (8%).  The second method generated 4% more mismatches (40,975).  The greater mismatch in method two is expected since BEGALE does not integrate over known genotypes.
 
 
+![phasing-results](https://github.com/jewmanchue/vcflib/raw/master/examples/phasing-results.png)
+
