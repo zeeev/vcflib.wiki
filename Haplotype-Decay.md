@@ -1,4 +1,6 @@
-## XPEHH is a popular tool for examining the differences in haplotype decay between two populations. For further reading follow the link: [Sabeti et al. 2007](http://www.nature.com/nature/journal/v449/n7164/full/nature06250.html)
+## Description
+
+XPEHH is a popular tool for examining the differences in haplotype decay between two populations. For further reading follow the link: [Sabeti et al. 2007](http://www.nature.com/nature/journal/v449/n7164/full/nature06250.html)
 
 
 Usage statement:
