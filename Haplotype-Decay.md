@@ -49,7 +49,7 @@ samples/scaffold612.vcf.gz  --phased 0 --region scaffold612 > t.txt
 
 The resulting plot:
 
-![xpehh](https://github.com/jewmanchue/vcflib/raw/master/examples/xpehh_WedApr23_11_30_10.png)
+![xpehh](https://github.com/jewmanchue/vcflib/blob/master/examples/xp-unphased.txt_TueApr29_13_20_58.png)
 
 
 Running gl-XPEHH with provided BEGALE-phased data:
@@ -67,4 +67,3 @@ samples/scaffold612.vcf.gz  --phased 1 --region scaffold612 > t.txt
 The resulting plot:
 
 ![](https://github.com/jewmanchue/vcflib/raw/master/examples/xp-phased.txt_TueApr29_13_20_47.png)
-
