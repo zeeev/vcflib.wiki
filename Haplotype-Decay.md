@@ -32,7 +32,7 @@ INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kro
 
 ```
 
-Running gl-XPEHH with provided data:
+Running gl-XPEHH with provided un-phased:
 
 ```
 cd samples 
@@ -41,7 +41,7 @@ tabix -p vcf scaffold612.vcf.gz
 
 bin/gl-XPEHH --target 47,66,71,75,76,84,89,92 --background 
 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91  --file 
-samples/scaffold612.vcf.gz  --region scaffold612:0-800000 > t.txt 
+samples/scaffold612.vcf.gz  --phase 0 --region scaffold612 > t.txt 
 
  R --vanilla < bin/plotXPEHH.R --args t.txt 
 
@@ -50,3 +50,17 @@ samples/scaffold612.vcf.gz  --region scaffold612:0-800000 > t.txt
 The resulting plot:
 
 ![xpehh](https://github.com/jewmanchue/vcflib/raw/master/examples/xpehh_WedApr23_11_30_10.png)
+
+
+Running gl-XPEHH with provided BEGALE-phased data:
+
+```
+
+bin/gl-XPEHH --target 47,66,71,75,76,84,89,92 --background 
+48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91  --file 
+samples/scaffold612.vcf.gz  --phase 1 --region scaffold612 > t.txt 
+
+ R --vanilla < bin/plotXPEHH.R --args t.txt 
+
+```
+
