@@ -1,4 +1,4 @@
-# Association testing with GPA++
+# Association testing with GPAT++
 
 Quick links:
 
