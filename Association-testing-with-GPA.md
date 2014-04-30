@@ -34,8 +34,8 @@ Output : 3 columns :
 
 INFO: usage:  pFst --target 0,1,2,3,4,5,6,7 --background 11,12,13,16,17,19,22 --file my.vcf --deltaaf 0.1
 
-INFO: required: t,target     -- a zero bases comma seperated list of target individuals corrisponding to VCF columns
-INFO: required: b,background -- a zero bases comma seperated list of background individuals corrisponding to VCF columns
+INFO: required: t,target     -- a zero based comma seperated list of target individuals corrisponding to VCF columns
+INFO: required: b,background -- a zero based comma seperated list of background individuals corrisponding to VCF columns
 INFO: required: f,file a     -- proper formatted VCF.  the FORMAT field MUST contain "PL"
 INFO: optional: d,deltaaf    -- skip sites where the difference in allele frequencies is less than deltaaf, default is zero
 INFO: optional: c,counts     -- use genotype counts rather than genotype likelihoods to estimate parameters, default false
@@ -102,8 +102,8 @@ Output : 11 columns :
 
 INFO: usage:  bFst --target 0,1,2,3,4,5,6,7 --background 11,12,13,16,17,19,22 --file my.vcf --deltaaf 0.1
 
-INFO: required: t,target     -- a zero bases comma seperated list of target individuals corrisponding to VCF columns
-INFO: required: b,background -- a zero bases comma seperated list of background individuals corrisponding to VCF columns
+INFO: required: t,target     -- a zero based comma seperated list of target individuals corrisponding to VCF columns
+INFO: required: b,background -- a zero based comma seperated list of background individuals corrisponding to VCF columns
 INFO: required: f,file a     -- a proper formatted VCF file.  the FORMAT field MUST contain "PL"
 INFO: required: d,deltaaf    -- skip sites were the difference in allele frequency is less than deltaaf
 
