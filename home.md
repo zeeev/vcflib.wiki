@@ -1,4 +1,4 @@
-# What is GPA++ ?
+# What is GPAT++ ?
 
 **Authors:**
 
@@ -14,7 +14,7 @@ GPA++ is an extension of The Genotype Phenotype Association Toolkit. The perl im
 
 #GPA++ wiki links:
 
-* [Installing GPA++](https://github.com/jewmanchue/vcflib/wiki/installing)
+* [Installing GPA++](https://github.com/jewmanchue/vcflib/wiki/Installing-GPA--)
 * [Association testing ](https://github.com/jewmanchue/vcflib/wiki/Association-testing-with-GPA)
 * [Haplotype decay](https://github.com/jewmanchue/vcflib/wiki/Haplotype-Decay)
 * [Smoothing GPA++](https://github.com/jewmanchue/vcflib/wiki/GPA---smoothing)
