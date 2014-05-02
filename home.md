@@ -14,7 +14,7 @@ GPAT++ is a C++ extension of The Genotype Phenotype Association Toolkit. The per
 
 #GPA++ wiki links:
 
-* [Installing GPAT++](https://github.com/jewmanchue/vcflib/wiki/Installing-GPA--)
+* [Installing GPAT++](https://github.com/jewmanchue/vcflib/wiki/Installing-GPAT)
 * [Association testing ](https://github.com/jewmanchue/vcflib/wiki/Association-testing-with-GPAT)
 * [Haplotype decay](https://github.com/jewmanchue/vcflib/wiki/Haplotype-Decay)
 * [Smoothing GPAT++](https://github.com/jewmanchue/vcflib/wiki/GPA---smoothing)
