@@ -1,5 +1,7 @@
 # What is GPAT++ ?
 
+![logo](https://github.com/jewmanchue/vcflib/raw/master/logos/websiteLogo.pdf)
+
 **Authors:**
 
 Zev Kronenberg, Mark Yandell. 
