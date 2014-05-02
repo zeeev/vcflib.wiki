@@ -1,6 +1,6 @@
 # What is GPAT++ ?
 
-![logo](https://github.com/jewmanchue/vcflib/raw/master/logos/websiteLogo.pdf)
+![logo](https://github.com/jewmanchue/vcflib/raw/master/logos/websiteLogo.png)
 
 **Authors:**
 
