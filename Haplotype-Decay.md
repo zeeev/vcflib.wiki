@@ -40,7 +40,7 @@ bgzip scaffold612.vcf
 tabix -p vcf scaffold612.vcf.gz
 
 bin/gl-XPEHH --target 47,66,71,75,76,84,89,92 --background 
-48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91  --file 
+2,3,4,5,6,7,21,22,22,23,24,26,26,28,31,32,33,34,35,36,37,39,40,41,42,44,45  --file 
 samples/scaffold612.vcf.gz  --phased 0 --region scaffold612 > t.txt 
 
  R --vanilla < bin/plotXPEHH.R --args t.txt 
@@ -57,7 +57,7 @@ Running gl-XPEHH with provided BEGALE-phased data:
 ```
 
 bin/gl-XPEHH --target 47,66,71,75,76,84,89,92 --background 
-48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91  --file 
+2,3,4,5,6,7,21,22,22,23,24,26,26,28,31,32,33,34,35,36,37,39,40,41,42,44,45  --file 
 samples/scaffold612.vcf.gz  --phased 1 --region scaffold612 > t.txt 
 
  R --vanilla < bin/plotXPEHH.R --args t.txt 
