@@ -49,7 +49,7 @@ INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kro
 **WARNING code blocks scroll horizontally**
 
 ```
-../bin/pFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf --counts   > 612.counts
+../bin/pFst --target 1,20,25,29,30,38,43,46 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf --counts   > 612.counts
 R --vanilla < ../bin/plotPfst.R --args 612.counts 
 
 ```
@@ -61,7 +61,7 @@ The resulting output:
 
 ```
 cd samples
-../bin/pFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf > 612.nocounts
+../bin/pFst --target 1,20,25,29,30,38,43,46 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf > 612.nocounts
 R --vanilla < ../bin/plotPfst.R --args 612.nocounts
 ```
 
@@ -115,7 +115,7 @@ INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kro
 
 ```
 cd samples
-../bin/bFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf > 612.bFst
+../bin/bFst --target 1,20,25,29,30,38,43,46 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf > 612.bFst
 R --vanilla < ../bin/plotBfst.R --args 612.bFst
 
 ```
@@ -154,7 +154,7 @@ INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kro
 
 ```
 cd samples
-../bin/wcFst --target 47,66,71,75,76,84,89,92 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf   > 612.wcfst.txt
+../bin/wcFst --target 1,20,25,29,30,38,43,46 --background 48,49,50,51,52,53,67,68,68,69,70,72,72,74,77,78,79,80,81,82,83,85,86,87,88,90,91 --deltaaf 0.0 --file scaffold612.vcf   > 612.wcfst.txt
 R --vanilla < ../bin/plotWCfst.R --args 612.wcfst.txt
 ```
 
