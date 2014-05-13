@@ -1,4 +1,3 @@
-
 ![logo](https://github.com/jewmanchue/vcflib/raw/master/logos/websiteLogo.png)
 
 # What is GPAT++ ?
@@ -14,11 +13,11 @@ The application of population genomics to non-model organisms is greatly facilit
 
 **GPAT++:**
 
-GPAT++ is a C++ extension of The Genotype Phenotype Association Toolkit. The perl implementation of GPA has more bells and whistles than GPA++, but lacks speed. 
+GPAT++ is a C++ extension of The Genotype Phenotype Association Toolkit. The perl implementation of GPAT has more bells and whistles than GPAT++, but lacks speed. 
 
 #GPA++ wiki links:
 
 * [Installing GPAT++](https://github.com/jewmanchue/vcflib/wiki/Installing-GPAT)
-* [Association testing with GPAT++ ](https://github.com/jewmanchue/vcflib/wiki/Association-testing-with-GPAT)
+* [Association testing with GPAT++ ](https://github.com/jewmanchue/vcflib/wiki/Association-testing-with-GPAT++)
 * [Measuring haplotype decay with GPAT++](https://github.com/jewmanchue/vcflib/wiki/Haplotype-Decay)
 * [Smoothing data with GPAT++](https://github.com/jewmanchue/vcflib/wiki/GPA---smoothing)
