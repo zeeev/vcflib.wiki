@@ -17,7 +17,7 @@
 
 **Authors:**
 
-Zev Kronenberg, Mark Yandell. 
+Zev Kronenberg, Brett Kennedy, Mark Yandell 
 
 **Abstract:**
 
