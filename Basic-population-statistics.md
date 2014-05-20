@@ -1,4 +1,4 @@
-To generate simple statistics about a population use the tool popStats.
+To generate simple statistics about a population use the popStats tool.
 
 ```
 INFO: help
@@ -23,4 +23,3 @@ INFO: required, y,type       -- genotype likelihood format; genotype : GL,PL,GP
 INFO: optional, r,region     -- a tabix compliant region : chr1:1-1000 or chr1
 INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu
 ```
-popStats
