@@ -23,3 +23,10 @@ INFO: required, y,type       -- genotype likelihood format; genotype : GL,PL,GP
 INFO: optional, r,region     -- a tabix compliant region : chr1:1-1000 or chr1
 INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu
 ```
+
+example with distributed data:
+
+```
+bin/popStats --target 0,1,2,3,4,5,6,7 --file samples/scaffold612.vcf --type PL > \
+scaffold612.target.stats.txt
+```
