@@ -5,7 +5,7 @@ INFO: help
 INFO: description:
       General population genetic statistics for each SNP
 
-Output : 3 columns :
+Output : 9 columns :
      1. seqid
      2. position
      3. target allele frequency
