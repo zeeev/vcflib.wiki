@@ -15,3 +15,9 @@ INFO: optional: d,derived    -- switch: which haplotype to count "00" vs "11"; d
 
 INFO: version 1.1.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu
 ```
+
+###Running provided example:
+
+```
+bin/LD --target 1,20,25,29,30,38,43,46 --background 2,3,4,5,6,7,21,22,22,23,24,26,26,28,31,32,33,34,35,36,37,39,40,41,42,44,45 --type GP --file samples/scaffold612.phased.vcf   -e -d -w 20 > t.ld.tx
+```
