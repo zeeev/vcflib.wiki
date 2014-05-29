@@ -16,7 +16,7 @@ GPA++ has three tools to test for population divergence at a SNV/SNP: wcFst, bFs
 
 pFst models the allele frequency spectrum of two populations (target and background) using the beta distribution.  The two parameters (alpha and beta) can be estimated using genotype counts or genotype likelihoods.  Once the parameters have been estimated pFst reports the probability of observing the target's allele frequency given the background.  By default genotype likelihoods are used as it can compensate for NGS genotyping errors.  If genotype likelihoods are not available for each genotype the "count" flag can be used to only use the genotypes.  
 
-### Usage for pFst :
+### Usage statement for pFst :
 ```
 INFO: help
 INFO: description:
@@ -76,7 +76,7 @@ While the differences are visually subtle, genome-wide pFst run with counts has 
 
 A Bayesian approach to Fst is calculated in bFST.  The fundamental concept was described by Kent Holsinger [(paper link)](http://digitalcommons.uconn.edu/cgi/viewcontent.cgi?article=1003&context=eeb_articles). This concept has been extended to use genotype likelihoods.  The major advantage of bFst is Fst credible intervals can be obtained. bFst uses Metropolis Hastings to sample the posterior of Fst and therefore it is very computationally expensive. bFst is only fit for assaying small genomic regions regions.  
 
-### Usage for bFst :
+### Usage statement for bFst :
 
 ```
 INFO: help: 
@@ -127,7 +127,7 @@ The resulting output:
 
 Weir and Cockerham's Fst estimator is implemented in wcFst [(paywal - paper link)](http://www.jstor.org/stable/2408641).  wcFst uses the called genotypes with no error modeling. 
 
-### Usage for wcFst :
+### Usage statement for wcFst :
 ```
 INFO: help
 INFO: description:
