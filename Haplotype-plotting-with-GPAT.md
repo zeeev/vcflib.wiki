@@ -1,4 +1,4 @@
-### Usage statement for plotHaps
+### Usage statement for plotHaps:
 ```
 INFO: help
 INFO: description:
@@ -15,7 +15,7 @@ INFO: version 1.0.1 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kro
 ```
 
 
-### Running provided example
+### Running provided example:
 
 ```
 bin/plotHaps --target  1,20,25,29,30,38,43,46 --file ~/gpat/samples/scaffold612.phased.vcf.gz  --type GP --region scaffold612:550000-650000 > headCrest.haps.txt
