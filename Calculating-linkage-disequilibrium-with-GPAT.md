@@ -1,5 +1,12 @@
-Linkage disequilibrium is the co-occurance of alleles on the same haplotype.  The LD program calculates the "D" statistic.  This metric quantifies the different between the expected haplotype frequencies and the observed haplotype frequency. 
+Linkage disequilibrium is the co-occurance of alleles on the same haplotype.  The LD program calculates the "D" statistic.  This metric quantifies the different between the expected haplotype frequencies and the observed haplotype frequency. Consider two positions in a genome (snpA & snpB) which have the reference allele frequencies of pA and pB across a population.  The reference haplotype would be "00" and have a frequency of p00.  D is calculated as  D = p00 - (pA*pB). 
 
+Worked example:
+
+snpA - pA: allele frequency of reference base at snpA - 0.1
+snpB - pB: allele frequency of reference base at snpB - 0.5
+00   - p0: frequency of seeing "00" or two references bases on the same haplotype: 0.4
+
+D = 0.4 - (0.1*0.5) = 0.35
 
 ### Usage statement for LD:
 
@@ -18,6 +25,10 @@ INFO: optional: d,derived    -- switch: which haplotype to count "00" vs "11"; d
 
 INFO: version 1.1.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu
 ```
+### Additional information about options:
+
+1. e,external: Use the frequency of snpA and snpB in another population (background) to estimate the expectation.  This can setting can be used to find differences in linkage between two populations. 
+1. d,derived : By default LD counts the reference haplotype "00".  There are many instances where the reference base is not correct.  the derived option allows the user to switch the reference to "11".  This means p00 = p11, pA = (1 -pA), pB = (1 -pB). 
 
 ###Running the provided example:
 
