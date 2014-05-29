@@ -1,3 +1,6 @@
+Linkage disequilibrium is the co-occurance of alleles on the same haplotype.  The LD program calculates the "D" statistic.  This metric quantifies the different between the expected haplotype frequencies and the observed haplotype frequency. 
+
+
 ### Usage statement for LD:
 
 ```
