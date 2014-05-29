@@ -1,3 +1,20 @@
+### Usage statement for plotHaps
+```
+INFO: help
+INFO: description:
+ plotHaps provides the formatted output that can be used with 'bin/plotHaplotypes.R'.
+Output : haplotype matrix and positions
+
+INFO: plotHaps  --target 0,1,2,3,4,5,6,7  --file my.phased.vcf.gz
+INFO: required: r,region     -- a tabix complian genomic range : "seqid:start-end" or "seqid"
+INFO: required: t,target     -- a zero base comma seperated list of target individuals corrisponding to VCF column s
+INFO: required: f,file       -- proper formatted phased VCF file
+INFO: required: y,type       -- genotype likelihood format: PL,GP,GP
+
+INFO: version 1.0.1 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu
+```
+
+
 ### Running provided example
 
 ```
