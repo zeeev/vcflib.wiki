@@ -6,7 +6,7 @@ INFO: description:
 Output : haplotype matrix and positions
 
 INFO: plotHaps  --target 0,1,2,3,4,5,6,7  --file my.phased.vcf.gz
-INFO: required: r,region     -- a tabix complian genomic range : "seqid:start-end" or "seqid"
+INFO: required: r,region     -- a tabix compliant genomic range : "seqid:start-end" or "seqid"
 INFO: required: t,target     -- a zero base comma seperated list of target individuals corrisponding to VCF column s
 INFO: required: f,file       -- proper formatted phased VCF file
 INFO: required: y,type       -- genotype likelihood format: PL,GP,GP
