@@ -4,10 +4,10 @@
 INFO: help
 INFO: description:
       Smoother averages a set of scores over a sliding genomic window.
-      Smoother slides over genomic coordinates not SNP index. In other words
-      The number of scores within a window will not be constant. The last
+      Smoother slides over genomic positions not the SNP indices. In other words
+      the number of scores within a window will not be constant. The last
       window for each seqid can be smaller than the defined window size.
-      Smoother automatically analyses seqids seperately.
+      Smoother automatically analyses different seqids seperately.
 Output : 4 columns :
      1. seqid
      2. window start
