@@ -25,7 +25,7 @@ The application of population genomics to non-model organisms is greatly facilit
 
 **GPAT++:**
 
-GPAT++ is a C++ extension of The Genotype Phenotype Association Toolkit. The perl implementation of GPAT has more bells and whistles than GPAT++, but lacks speed. 
+GPAT++ is a C++ extension of The Genotype Phenotype Association Toolkit. 
 
 #GPA++ wiki links:
 
