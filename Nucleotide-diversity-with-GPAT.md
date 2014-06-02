@@ -1,5 +1,4 @@
 
-
 ### Usage statement for sequenceDiversity:
 ```
 INFO: help
@@ -24,4 +23,9 @@ INFO: required: y,type       -- argument: type of genotype likelihood: PL, GL or
 INFO: optional; r,region     -- argumetn: a tabix compliant region : "seqid:0-100" or "seqid"
 
 INFO: version 1.1.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu
+```
+
+### Running provided example:
+```
+bin/sequenceDiversity --file samples/scaffold612.phased.vcf.gz --type GP --target 1,20,25,29,30,38,43,46 > pi-ehh.scaffold612"
 ```
