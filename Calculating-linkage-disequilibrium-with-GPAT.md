@@ -3,7 +3,9 @@ Linkage disequilibrium is the co-occurance of alleles on the same haplotype.  Th
 Worked example:
 
 snpA - pA: allele frequency of reference base at snpA - 0.1
+
 snpB - pB: allele frequency of reference base at snpB - 0.5
+
 00   - p0: frequency of seeing "00" or two references bases on the same haplotype: 0.4
 
 D = 0.4 - (0.1*0.5) = 0.35
