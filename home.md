@@ -27,9 +27,3 @@ The application of population genomics to non-model organisms is greatly facilit
 
 GPAT++ is a C++ extension of The Genotype Phenotype Association Toolkit. 
 
-#GPA++ wiki links:
-
-* [Installing GPAT++](https://github.com/jewmanchue/vcflib/wiki/Installing-GPAT)
-* [Association testing with GPAT++ ](https://github.com/jewmanchue/vcflib/wiki/Association-testing-with-GPAT)
-* [Measuring haplotype decay with GPAT++](https://github.com/jewmanchue/vcflib/wiki/Haplotype-Decay)
-* [Smoothing data with GPAT++](https://github.com/jewmanchue/vcflib/wiki/GPA---smoothing)
