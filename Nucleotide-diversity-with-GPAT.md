@@ -1,12 +1,13 @@
+
+
+### Usage statement for sequenceDiversity:
+```
 INFO: help
 INFO: description:
       The sequenceDiversity program calculates two popular metrics of  haplotype diversity: pi and
       extended haplotype homozygoisty (eHH).  Pi is calculated using the Nei and Li 1979 formulation.
       eHH a convenient way to think about haplotype diversity.  When eHH = 0 all haplotypes in the window
       are unique and when eHH = 1 all haplotypes in the window are identical. The window size is 20 SNPs.
-
-### Usage statement for seqeunceDiversity
-```### 
 Output : 5 columns:
          1.  seqid
          2.  start of window
