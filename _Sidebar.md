@@ -7,7 +7,6 @@ Haplotype methods:
 [Haplotype plotting](https://github.com/jewmanchue/vcflib/wiki/Haplotype-plotting-with-GPAT)
 
 [Linkage disequilibrium](https://github.com/jewmanchue/vcflib/wiki/Calculating-linkage-disequilibrium-with-GPAT)
-
 [Nucleotide diversity](https://github.com/jewmanchue/vcflib/wiki/Nucleotide-diversity-with-GPAT)
 
 Utilities:
