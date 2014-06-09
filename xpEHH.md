@@ -46,4 +46,4 @@ bin/xpEHH --target  1,20,25,29,30,38,43,46  --background \
 
 The resulting plot:
 
-![xpehh](https://github.com/jewmanchue/vcflib/raw/master/examples/xp-unphased.txt_TueApr29_13_20_58.png)
+![xpehh](https://github.com/jewmanchue/vcflib/raw/master/examples/xp-phased.txt_TueApr29_13_20_47.png)
