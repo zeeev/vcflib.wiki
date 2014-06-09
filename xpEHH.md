@@ -2,7 +2,7 @@
 
 XPEHH is a popular tool for examining the differences in haplotype decay between two populations. For further reading follow the link: [Sabeti et al. 2007(http://www.nature.com/nature/journal/v449/n7164/full/nature06250.html).  The standard implementation of XPEHH requires phased and imputed genotypes.
 
-### Usage statement for xpEHH
+### Usage statement for xpEHH:
 
 ```
 INFO: help
