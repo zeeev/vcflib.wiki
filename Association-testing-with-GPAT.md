@@ -12,25 +12,22 @@ pFst is a likelihood ratio test for allele frequency differences between populat
 ```
 INFO: help
 INFO: description:
-     pFst is a probabilistic approach for detecting differences in allele frequencies between two populations,           
-     a target and background.  pFst uses the conjugated form of the beta-binomial distributions to estimate              
-     the posterior distribution for the background's allele frequency.  pFst calculates the probability of observing     
-     the target's allele frequency given the posterior distribution of the background. By default	
-     pFst uses the genotype likelihoods to estimate alpha, beta and the allele frequency of the target group.  If you would like to assume	
-     all genotypes are correct set the count flag equal to one.                                    
+     pFst is a probabilistic approach for detecting differences in allele frequencies between two populations.
 
-Output : 3 columns :     
-     1. seqid            
-     2. position         
-     3. pFst probability 
+Output : 3 columns :
+     1. seqid
+     2. position
+     3. pFst probability
 
-INFO: usage:  pFst --target 0,1,2,3,4,5,6,7 --background 11,12,13,16,17,19,22 --file my.vcf --deltaaf 0.1
+INFO: usage:  pFst --target 0,1,2,3,4,5,6,7 --background 11,12,13,16,17,19,22 --file my.vcf --deltaaf 0.1 --type PL
 
-INFO: required: t,target     -- a zero based comma seperated list of target individuals corrisponding to VCF columns
-INFO: required: b,background -- a zero based comma seperated list of background individuals corrisponding to VCF columns
-INFO: required: f,file a     -- proper formatted VCF.  the FORMAT field MUST contain "PL"
-INFO: optional: d,deltaaf    -- skip sites where the difference in allele frequencies is less than deltaaf, default is zero
-INFO: optional: c,counts     -- use genotype counts rather than genotype likelihoods to estimate parameters, default false
+INFO: required: t,target     -- argument: a zero based comma separated list of target individuals corrisponding to VCF columns
+INFO: required: b,background -- argument: a zero based comma separated list of background individuals corrisponding to VCF columns
+INFO: required: f,file       -- argument: a properly formatted VCF.
+INFO: required: y,type       -- argument: genotype likelihood format ; genotypes: GP,GL or PL; pooled: PO
+INFO: optional: d,deltaaf    -- argument: skip sites where the difference in allele frequencies is less than deltaaf, default is zero
+INFO: optional: r,region     -- argument: a tabix compliant genomic range : seqid or seqid:start-end
+INFO: optional: c,counts     -- switch  : use genotype counts rather than genotype likelihoods to estimate parameters, default false
 
 INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu
 
@@ -41,7 +38,7 @@ INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kro
 **WARNING code blocks scroll horizontally**
 
 ```
-../bin/pFst --target 1,20,25,29,30,38,43,46 --background 2,3,4,5,6,7,21,22,22,23,24,26,26,28,31,32,33,34,35,36,37,39,40,41,42,44,45 --deltaaf 0.0 --file scaffold612.vcf --counts   > 612.counts
+../bin/pFst --target 1,20,25,29,30,38,43,46 --background 2,3,4,5,6,7,21,22,22,23,24,26,26,28,31,32,33,34,35,36,37,39,40,41,42,44,45 --deltaaf 0.0 --file scaffold612.vcf --counts --type PL   > 612.counts
 R --vanilla < ../bin/plotPfst.R --args 612.counts 
 
 ```
@@ -53,7 +50,7 @@ The resulting output:
 
 ```
 cd samples
-../bin/pFst --target 1,20,25,29,30,38,43,46 --background 2,3,4,5,6,7,21,22,22,23,24,26,26,28,31,32,33,34,35,36,37,39,40,41,42,44,45 --deltaaf 0.0 --file scaffold612.vcf > 612.nocounts
+../bin/pFst --target 1,20,25,29,30,38,43,46 --background 2,3,4,5,6,7,21,22,22,23,24,26,26,28,31,32,33,34,35,36,37,39,40,41,42,44,45 --deltaaf 0.0 --file scaffold612.vcf --type PL > 612.nocounts
 R --vanilla < ../bin/plotPfst.R --args 612.nocounts
 ```
 
@@ -63,6 +60,46 @@ The resulting output:
 ![without-counts](https://github.com/jewmanchue/vcflib/raw/master/examples/612.nocounts_FriApr11_13_16_38.png)
 
 While the differences are visually subtle, genome-wide pFst run with counts has a higher signal to noise ratio. Use genotype likelihood when available! 
+
+##wcFst
+
+Weir and Cockerham's Fst estimator is implemented in wcFst [(paywal - paper link)](http://www.jstor.org/stable/2408641).  wcFst uses the called genotypes with no error modeling. 
+
+### Usage statement for wcFst :
+```
+INFO: help
+INFO: description:
+      wcFst is Weir & Cockerham's Fst for two populations.  Negative values are VALID,  
+      they are sites with excessive hetrozygosity. For more information see Evolution, Vol. 38 N. 6 Nov 1984. 
+      Specifically wcFst uses equations 1,2,3,4.                                                              
+
+Output : 3 columns :     
+     1. seqid            
+     2. position         
+     3. wcFst            
+
+INFO: usage:  wcFst --target 0,1,2,3,4,5,6,7 --background 11,12,13,16,17,19,22 --file my.vcf --deltaaf 0.1
+
+INFO: required: t,target     -- a zero bases comma seperated list of target individuals corrisponding to VCF columns
+INFO: required: b,background -- a zero bases comma seperated list of background individuals corrisponding to VCF columns
+INFO: required: f,file a     -- proper formatted VCF.  the FORMAT field MUST contain "PL"
+INFO: optional: d,deltaaf    -- skip sites where the difference in allele frequencies is less than deltaaf, default is zero
+
+INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu 
+```
+
+### Running distributed example:
+
+```
+cd samples
+../bin/wcFst --target 1,20,25,29,30,38,43,46 --background 2,3,4,5,6,7,21,22,22,23,24,26,26,28,31,32,33,34,35,36,37,39,40,41,42,44,45 --deltaaf 0.0 --file scaffold612.vcf   > 612.wcfst.txt
+R --vanilla < ../bin/plotWCfst.R --args 612.wcfst.txt
+```
+
+The resulting output:
+
+![wc-fst](https://github.com/jewmanchue/vcflib/raw/master/examples/612.wcfst.txt_FriApr11_13_17_02.png)
+
 
 ##bFst
 
@@ -114,42 +151,3 @@ R --vanilla < ../bin/plotBfst.R --args 612.bFst
 The resulting output:
 
 ![bFst](https://github.com/jewmanchue/vcflib/raw/master/examples/612.bFst_SatApr12_12_29_17.png)
-
-##wcFst
-
-Weir and Cockerham's Fst estimator is implemented in wcFst [(paywal - paper link)](http://www.jstor.org/stable/2408641).  wcFst uses the called genotypes with no error modeling. 
-
-### Usage statement for wcFst :
-```
-INFO: help
-INFO: description:
-      wcFst is Weir & Cockerham's Fst for two populations.  Negative values are VALID,  
-      they are sites with excessive hetrozygosity. For more information see Evolution, Vol. 38 N. 6 Nov 1984. 
-      Specifically wcFst uses equations 1,2,3,4.                                                              
-
-Output : 3 columns :     
-     1. seqid            
-     2. position         
-     3. wcFst            
-
-INFO: usage:  wcFst --target 0,1,2,3,4,5,6,7 --background 11,12,13,16,17,19,22 --file my.vcf --deltaaf 0.1
-
-INFO: required: t,target     -- a zero bases comma seperated list of target individuals corrisponding to VCF columns
-INFO: required: b,background -- a zero bases comma seperated list of background individuals corrisponding to VCF columns
-INFO: required: f,file a     -- proper formatted VCF.  the FORMAT field MUST contain "PL"
-INFO: optional: d,deltaaf    -- skip sites where the difference in allele frequencies is less than deltaaf, default is zero
-
-INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu 
-```
-
-### Running distributed example:
-
-```
-cd samples
-../bin/wcFst --target 1,20,25,29,30,38,43,46 --background 2,3,4,5,6,7,21,22,22,23,24,26,26,28,31,32,33,34,35,36,37,39,40,41,42,44,45 --deltaaf 0.0 --file scaffold612.vcf   > 612.wcfst.txt
-R --vanilla < ../bin/plotWCfst.R --args 612.wcfst.txt
-```
-
-The resulting output:
-
-![wc-fst](https://github.com/jewmanchue/vcflib/raw/master/examples/612.wcfst.txt_FriApr11_13_17_02.png)
