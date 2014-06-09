@@ -6,6 +6,8 @@ Haplotype methods:
 
 [Haplotype plotting](https://github.com/jewmanchue/vcflib/wiki/Haplotype-plotting-with-GPAT)
 
+[Linkage disequilibrium](https://github.com/jewmanchue/vcflib/wiki/Calculating-linkage-disequilibrium-with-GPAT)
+
 Utilities:
 
 [1KG target and background index ](https://github.com/jewmanchue/vcflib/wiki/1KG-population-cheat-sheet)
