@@ -2,8 +2,9 @@ SNP methods:
 
 [pFst, wcFst, bFst](https://github.com/jewmanchue/vcflib/wiki/Association-testing-with-GPAT)
 
-
 Haplotype methods:
+
+[Haplotype plotting](https://github.com/jewmanchue/vcflib/wiki/Haplotype-plotting-with-GPAT)
 
 Utilities:
 
