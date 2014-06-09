@@ -6,7 +6,7 @@ GPAT++ has three tools to test for population divergence at a SNV/SNP: wcFst, bF
 
 ##pFst
 
-pFst is a likelihood ratio test, testing for a difference in allele frequency between populations.  The parameters of the test are estimated using genotype counts or genotype likelihoods.  By default genotype likelihoods are used as it can compensate for NGS genotyping errors.  If genotype likelihoods are not available the "count" flag should be specified.  
+pFst is a likelihood ratio test for allele frequency differences between populations.  The parameters of the test are estimated using genotype counts or genotype likelihoods.  By default genotype likelihoods are used as it can compensate for NGS genotyping errors.  If genotype likelihoods are not available the "count" flag should be specified.  
 
 ### Usage statement for pFst :
 ```
