@@ -48,4 +48,4 @@ The resulting plot:
 
 ![xpehh](https://github.com/jewmanchue/vcflib/raw/master/examples/xp-phased.txt_TueApr29_13_20_47.png)
 
-While this plot does not look as impressive as the associations tools' output (pFst, wcFst & pFst) it reflects reality. 
+While this plot does not look as impressive as the associations tools' output (pFst, wcFst & pFst) it reflects reality.
