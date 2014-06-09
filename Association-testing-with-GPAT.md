@@ -69,23 +69,27 @@ Weir and Cockerham's Fst estimator is implemented in wcFst [(paywal - paper link
 ```
 INFO: help
 INFO: description:
-      wcFst is Weir & Cockerham's Fst for two populations.  Negative values are VALID,  
-      they are sites with excessive hetrozygosity. For more information see Evolution, Vol. 38 N. 6 Nov 1984. 
-      Specifically wcFst uses equations 1,2,3,4.                                                              
+      wcFst is Weir & Cockerham's Fst for two populations.  Negative values are VALID,
+      they are sites which can be treated as zero Fst. For more information see Evolution, Vol. 38 N. 6 Nov 1984.
+      Specifically wcFst uses equations 1,2,3,4.
 
-Output : 3 columns :     
-     1. seqid            
-     2. position         
-     3. wcFst            
+Output : 3 columns :
+     1. seqid
+     2. position
+     3. target allele frequency
+     4. background allele frequency
+     5. wcFst
 
-INFO: usage:  wcFst --target 0,1,2,3,4,5,6,7 --background 11,12,13,16,17,19,22 --file my.vcf --deltaaf 0.1
+INFO: usage:  wcFst --target 0,1,2,3,4,5,6,7 --background 11,12,13,16,17,19,22 --file my.vcf --deltaaf 0.1 --type PL
 
-INFO: required: t,target     -- a zero bases comma seperated list of target individuals corrisponding to VCF columns
-INFO: required: b,background -- a zero bases comma seperated list of background individuals corrisponding to VCF columns
-INFO: required: f,file a     -- proper formatted VCF.  the FORMAT field MUST contain "PL"
-INFO: optional: d,deltaaf    -- skip sites where the difference in allele frequencies is less than deltaaf, default is zero
+INFO: required: t,target     -- argument: a zero based comma separated list of target individuals corrisponding to VCF columns
+INFO: required: b,background -- argument: a zero based comma separated list of background individuals corrisponding to VCF columns
+INFO: required: f,file       -- argument: proper formatted VCF
+INFO: required, y,type       -- argument: genotype likelihood format; genotype : GL,PL,GP
+INFO: optional: r,region     -- argument: a tabix compliant genomic range: seqid or seqid:start-end
+INFO: optional: d,deltaaf    -- argument: skip sites where the difference in allele frequencies is less than deltaaf, default is zero
 
-INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu 
+INFO: version 1.1.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu
 ```
 
 ### Running distributed example:
