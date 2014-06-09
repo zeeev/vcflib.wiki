@@ -10,7 +10,7 @@ INFO: description:
 
      Example:
      D   C  B   A
-     \   \/    /
+     \  / /    /
       \  /    /
        \    /
         \  /
