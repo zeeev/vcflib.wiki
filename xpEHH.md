@@ -2,6 +2,8 @@
 
 XPEHH is a popular tool for examining the differences in haplotype decay between two populations. For further reading follow the link: [Sabeti et al. 2007(http://www.nature.com/nature/journal/v449/n7164/full/nature06250.html).  The standard implementation of XPEHH requires phased and imputed genotypes.
 
+### Usage statement for xpEHH
+
 ```
 INFO: help
 INFO: description:
@@ -27,7 +29,7 @@ INFO: optional: r,region     -- argument: a tabix compliant genomic range: seqid
 INFO: version 1.1.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu
 ```
 
-Running gl-XPEHH with provided un-phased:
+### Running xpEHH with provided data:
 
 ```
 cd samples 
