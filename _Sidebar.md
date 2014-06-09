@@ -8,6 +8,8 @@ Haplotype methods:
 
 [Linkage disequilibrium](https://github.com/jewmanchue/vcflib/wiki/Calculating-linkage-disequilibrium-with-GPAT)
 
+[Nucleotide diversity](https://github.com/jewmanchue/vcflib/wiki/Nucleotide-diversity-with-GPAT)
+
 Utilities:
 
 [1KG target and background index ](https://github.com/jewmanchue/vcflib/wiki/1KG-population-cheat-sheet)
