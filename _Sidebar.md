@@ -4,7 +4,7 @@ Installing GPAT++:
 SNP methods:
 
 [pFst, wcFst, bFst](https://github.com/jewmanchue/vcflib/wiki/Association-testing-with-GPAT)  
-[basis population statistics ](https://github.com/jewmanchue/vcflib/wiki/Basic-population-statistics-with-GPAT)
+[Basic population statistics ](https://github.com/jewmanchue/vcflib/wiki/Basic-population-statistics-with-GPAT)
 
 Haplotype methods:
 
