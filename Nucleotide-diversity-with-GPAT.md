@@ -1,3 +1,6 @@
+This method calculates pi and EHH for bi-allelic SNPs.  The result is dependent on window size.  With larger windows fewer haplotypes are shared resulting in higher diversity.  Choose a window size carefully. 
+
+
 
 ### Usage statement for sequenceDiversity:
 ```
