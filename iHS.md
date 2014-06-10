@@ -1,4 +1,4 @@
-IHS is a popular within population test for selection.  It measure the decay of haplotypes containing the reference and non-reference allele. 
+IHS is a popular within population test for selection.  It measures the decay of haplotypes containing the reference and non-reference allele. 
 
 ### Usage statement for iHS 
 
