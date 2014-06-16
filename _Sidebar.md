@@ -5,7 +5,7 @@ SNP methods:
 
 [pFst, wcFst, bFst](https://github.com/jewmanchue/vcflib/wiki/Association-testing-with-GPAT)  
 [Basic population statistics ](https://github.com/jewmanchue/vcflib/wiki/Basic-population-statistics-with-GPAT)  
-[per-site abba baba](https://github.com/jewmanchue/vcflib/wiki/ABBA-BABA)
+
 
 Haplotype methods:
 
