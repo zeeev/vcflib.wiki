@@ -1,4 +1,5 @@
 Installing GPAT++:  
+  
 [Instructions](https://github.com/jewmanchue/vcflib/wiki/Installing-GPAT)
 
 SNP methods:
