@@ -1,4 +1,4 @@
-HapLRT is a likelihood ratio test that models the haplotype length distributions of the target and background. For each SNP hapLRT measures the number of SNPs required to ablate haplotype sharing in each population (target and background).  This distributions of haplotypes lengths is modeled with an exponential distribution.  A p-value is calculated using a likelihood ratio test, which is chi-Squared distributed with one degree of freedom.    
+HapLRT is a likelihood ratio test that models the haplotype length distributions of the target and background populations. For variant site hapLRT measures the number of SNPs required to ablate haplotype sharing in each population (target and background).  This distributions of haplotypes lengths are modeled by the exponential distribution ([wiki link](http://en.wikipedia.org/wiki/Exponential_distribution)).  A p-value is calculated using a likelihood ratio test, which is chi-Squared distributed with one degree of freedom.    
 
 ### Usage statement for hapLrt:
 ```
