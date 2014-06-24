@@ -15,6 +15,7 @@ Haplotype methods:
 [xpEHH](https://github.com/jewmanchue/vcflib/wiki/xpEHH)  
 [iHS](https://github.com/jewmanchue/vcflib/wiki/iHS)
 [hapLrt](https://github.com/jewmanchue/vcflib/wiki/hapLrt)  
+  
 Utilities:
 
 [Smoothing GPAT++ output](https://github.com/jewmanchue/vcflib/wiki/Smoothing-with-GPAT)  
