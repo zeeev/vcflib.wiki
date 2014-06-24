@@ -13,7 +13,7 @@ R --vanilla < bin/plotHapLrt.R --args ~/gpat/t.hapLRT.txt
 The resulting plot:
 ![hapLRT](https://github.com/jewmanchue/vcflib/raw/master/examples/t.hapass.txt_TueJun24_11_52_08.png)
 
-Negative values are SNPs where the background haplotypes are longer than the target haplotypes.  For comparison XP-EHH is plotted below.  The signal to noise ratio is much cleaner in hapLrt than XP-EHH.
+Negative values are SNPs where the background haplotypes are longer than the target haplotypes.  For comparison XP-EHH is plotted below.  The signal to noise ratio is much higher in hapLrt than XP-EHH.
 
 
 ![xpehh](https://github.com/jewmanchue/vcflib/raw/master/examples/xp-phased.txt_TueApr29_13_20_47.png)
