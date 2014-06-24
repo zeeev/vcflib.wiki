@@ -13,7 +13,7 @@ Haplotype methods:
 [Linkage disequilibrium](https://github.com/jewmanchue/vcflib/wiki/Calculating-linkage-disequilibrium-with-GPAT)  
 [Nucleotide diversity](https://github.com/jewmanchue/vcflib/wiki/Nucleotide-diversity-with-GPAT)  
 [xpEHH](https://github.com/jewmanchue/vcflib/wiki/xpEHH)  
-[iHS](https://github.com/jewmanchue/vcflib/wiki/iHS)
+[iHS](https://github.com/jewmanchue/vcflib/wiki/iHS)  
 [hapLrt](https://github.com/jewmanchue/vcflib/wiki/hapLrt)  
   
 Utilities:
