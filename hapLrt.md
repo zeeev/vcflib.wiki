@@ -1,0 +1,1 @@
+Under artificial selection a particular haplotype is enriched in the target group compared to the background group.  hapLrt compares the distribution of the haplotype lengths in the target to the background.  If the two distributions are different hapLrt a significant p-value is assigned. 
