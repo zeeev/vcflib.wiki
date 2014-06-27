@@ -8,6 +8,16 @@
 
 All program can be found in vcflib/bin.  An example of running one of the programs:
 
+```
 bin/bFst --help
+```
+
+# Keeping update to date:
+
+To update your copy of GPAT just type:
+
+```
+make update
+```
 
 GPAT++ uses the Erik Garrison's vcflib [(git profile)](https://github.com/ekg) for parsing and indexing VCF files.  Many thanks to Erik.
