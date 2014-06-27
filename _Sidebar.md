@@ -1,4 +1,4 @@
-Installing GPAT++:  
+Installing GPAT++ / updating:  
   
 [Instructions](https://github.com/jewmanchue/vcflib/wiki/Installing-GPAT)
 
