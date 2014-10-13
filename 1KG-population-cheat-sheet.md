@@ -13,7 +13,7 @@ VCF
 positional arguments:
   VCF         VCF of 1000 Genomes individuals
   Population  1KG identifier for populationto be found in the index, enter
-              "ALL|" to print index for all populations in the VCF
+              "All" to print index for all populations in the VCF
 
 optional arguments:
   -h, --help  show this help message and exit
