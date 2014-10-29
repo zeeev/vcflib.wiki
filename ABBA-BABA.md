@@ -29,5 +29,6 @@ INFO: required: t,tree       -- a zero based comma seperated list of target indi
 INFO: required: f,file       -- a properly formatted VCF.
 INFO: required: y,type       -- genotype likelihood format ; genotypes: GP,GL or PL;
 
-INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg; email : zev.kronenberg@utah.edu
+INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg & EJ Osborne; email : zev.kronenberg@utah.edu 
+
 ```
