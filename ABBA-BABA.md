@@ -52,6 +52,6 @@ R --vanilla < ../bin/plotSmoothed.R --args scaffold612.d-stat.10kb.txt abba-baba
 ```
 The resulting output:
 
-
+![with-counts](https://github.com/jewmanchue/vcflib/blob/master/examples/scaffold612.d-stat.10kb.txt_abba-baba_WedOct29_10_17_10.png)
 
 
