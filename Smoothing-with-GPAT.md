@@ -19,7 +19,7 @@ INFO: usage: smoother --format pFst --file GPA.output.txt
 INFO: required: f,file     -- argument: a file created by GPAT++
 INFO: required: o,format   -- argument: format of input file, case sensative
                               availible format options:
-                                wcFst, pFst, bFst, iHS, xpEHH
+                                wcFst, pFst, bFst, iHS, xpEHH, abba-baba
 INFO: optional: w,window   -- argument: size of genomic window in base pairs (default 5000)
 INFO: optional: s,step     -- argument: window step size in base pairs (default 1000)
 
