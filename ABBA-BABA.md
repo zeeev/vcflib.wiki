@@ -44,11 +44,14 @@ INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg & EJ Osborne; em
 **WARNING code blocks scroll horizontally**
 
 ```
+cd samples/
 ../bin/abba-baba --tree 0,1,2,3 --file scaffold612.vcf --type PL > scaffold612.abba-baba.txt
 ../bin/smoother --format abba-baba --file scaffold612.abba-baba.txt -w 10000 > scaffold612.d-stat.10kb.txt
 R --vanilla < ../bin/plotSmoothed.R --args scaffold612.d-stat.10kb.txt abba-baba
 
 ```
+The resulting output:
+
 
 
 
