@@ -1,3 +1,9 @@
+##ABBA-BABA
+
+The ABBA-BABA test takes a predefined phylogeny of four taxa supplied by the user and searches for variant sites that either conform to an ABBA or BABA inheritance pattern, where "A" represents ancestral and "B" derived allele states. Under the null model of incomplete lineage sorting and a lack of gene flow between between populations, we expect ABBA and BABA sites to occur with equal frequency. Finding an excess of either pattern can indicate gene flow between the two taxa with an excess of shared derived alleles. 
+
+These patterns can then be combined using window based approaches to calculate Patterson's D statistic, which acts to measure an excess of shared derived alleles in either the ABBA (positive D-stat values) or BABA (negative D-stat values) tree topologies. Under the null assumption, Patterson's D statistic should be zero. 
+
 ### Usage for abba-baba:
 
 ```
@@ -32,3 +38,17 @@ INFO: required: y,type       -- genotype likelihood format ; genotypes: GP,GL or
 INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg & EJ Osborne; email : zev.kronenberg@utah.edu 
 
 ```
+
+### Running provided example:
+
+**WARNING code blocks scroll horizontally**
+
+```
+../bin/abba-baba --tree 0,1,2,3 --file scaffold612.vcf --type PL > scaffold612.abba-baba.txt
+../bin/smoother --format abba-baba --file scaffold612.abba-baba.txt -w 10000 > scaffold612.d-stat.10kb.txt
+R --vanilla < ../bin/plotSmoothed.R --args scaffold612.d-stat.10kb.txt abba-baba
+
+```
+
+
+
