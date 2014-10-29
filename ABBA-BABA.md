@@ -41,6 +41,8 @@ INFO: version 1.0.0 ; date: April 2014 ; author: Zev Kronenberg & EJ Osborne; em
 
 ### Running provided example:
 
+We first start by finding positions across the vcf file that have ABBA vs BABA inheritance patterns according to the user specified phylogeny with the --tree argument. After this, we can run the smoother function to calculate the Patternson's D statistic in specified window sizes across the region. Last, visualization is done with the plotSmoothed.R script. 
+
 **WARNING code blocks scroll horizontally**
 
 ```
