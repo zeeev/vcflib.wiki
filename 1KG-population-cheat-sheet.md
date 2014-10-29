@@ -2,6 +2,8 @@
 
 This simple accessory script gives a comma separate index for 1000 Genomes individuals of a given ethnicity within a VCF.  The file "1KG_IDs.txt" must accompany the script, as it contains the ethnic identifiers for each 1KG ID.
 
+The current install has IDs for the 1KG version 3 release contained in 1KG_IDs.txt. Please be aware that this may not be up to date with the current sample set from the 1KG project; the script should be portable to new releases as long as the user generates a new tab delimited text file with the sample ID and population. 
+
 Usage:
 
 ```
@@ -21,4 +23,4 @@ optional arguments:
 
 
 
-author: Brett Kennedy 
+author: Brett Kennedy & EJ Osborne
